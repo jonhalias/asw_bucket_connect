@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagenes</title>
+    <style>
+        img{
+            width: 50px;
+            height: 50px;
+            border: 1px solid #000;
+            margin: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bienvenidos</h1>
+    <div class="añadir_imagenes">
+        <h2>Añadir una imagen</h2>
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <label for="img_id">Añade una imagen</label><br>
+            <input type="file" name="img_id" id="img_id"><br>
+            <button type="submit">Añadir</button>
+        </form>
+    </div>
+    <h3>Galeria</h3>
+    <div class="imagenes" id="imagenes"></div>
+    <script src="./inicio.js"></script>
+</body>
+</html>
